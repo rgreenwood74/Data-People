@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Data People | Specialist Data, AI & Tech Recruitment</title>
+  <style>
+    body { font-family: sans-serif; margin:0; background-color:#0f172a; color:#f8fafc; line-height:1.6; }
+    a { text-decoration:none; color:inherit; }
+    header, section, footer { max-width:960px; margin:auto; padding:60px 20px; }
+    header { text-align:center; position:relative; background-image:url('hero.png'); background-size:cover; background-position:center; color:#f8fafc; border-radius:12px; padding:100px 20px; }
+    header img { height:60px; width:60px; border-radius:12px; margin-bottom:20px; }
+    header h2 { font-size:2.5rem; margin:20px 0; }
+    .btn { background-color:#6366f1; padding:15px 30px; border-radius:8px; color:white; font-weight:bold; display:inline-block; transition:0.3s; }
+    .btn:hover { background-color:#4f46e5; }
+    h3 { font-size:2rem; margin-bottom:15px; }
+    ul { list-style:none; padding-left:0; }
+    li::before { content:'• '; color:#6366f1; }
+    section { border-bottom:1px solid #1e293b; border-radius:12px; margin-bottom:20px; padding:40px 20px; }
+    .section-image { width:100%; max-width:800px; margin:20px auto; border-radius:12px; }
+    .contact-section { background-color:#1e293b; text-align:center; border-radius:12px; padding:60px 20px; }
+    footer { text-align:center; font-size:0.9rem; border-top:1px solid #1e293b; padding:30px 20px; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="logo.png" alt="Data People Logo">
+    <h1>Data People</h1>
+    <p>data-people.co.uk</p>
+    <h2>Specialist Data, AI & Tech Recruitment | Scotland & UK</h2>
+    <a href="mailto:hello@data-people.co.uk" class="btn" style="margin-top:20px;">Talk to Data People</a>
+  </header>
+
+  <section>
+    <h3>Who We Are</h3>
+    <p>Data People is a boutique data, artificial intelligence, and technology recruitment specialist, providing both permanent and contract resource. Serving ambitious organisations across Scotland and the UK. With over 40 years of combined experience in tech, data and executive hiring, we bring a depth of industry knowledge and personal service that larger firms struggle to match.</p>
+  </section>
+
+  <section>
+    <h3>What We Do</h3>
+    <p>We partner with businesses of all sizes — from fast-growing tech teams to established enterprises — to find, attract and place top-tier talent in roles across the full data and technology lifecycle, including:</p>
+    <img src="what-we-do.png" alt="What We Do Illustration" class="section-image">
+    <ul>
+      <li>Data Engineering</li>
+      <li>Data Analysis</li>
+      <li>AI, Data Science and Machine Learning</li>
+      <li>Data Strategy, Management, Governance and Leadership</li>
+      <li>Customer Analytics and Insight</li>
+      <li>Risk Analytics</li>
+    </ul>
+  </section>
+
+  <section>
+    <h3>Why It Matters</h3>
+    <img src="why-it-matters.png" alt="Why It Matters Illustration" class="section-image">
+    <p>The modern data and AI landscape evolves rapidly. Hiring the right people isn’t just about filling roles — it’s about building teams that can drive innovation, unlock insights, and deliver business outcomes. We combine domain expertise with a deeply personalised approach, meaning:</p>
+    <ul>
+      <li>Access to a network of personally known Data experts</li>
+      <li>Faster quality placements</li>
+      <li>Better cultural fits</li>
+      <li>Higher retention</li>
+      <li>Reduced hiring risk</li>
+    </ul>
+  </section>
+
+  <section>
+    <h3>How We Do It</h3>
+    <img src="how-we-do-it.png" alt="How We Do It Illustration" class="section-image">
+    <ul>
+      <li>Market-informed talent strategies</li>
+      <li>Active headhunting and network engagement</li>
+      <li>Tailored role briefs and candidate mapping</li>
+      <li>In-depth screening and technical validation</li>
+      <li>End-to-end support through offer to onboarding</li>
+    </ul>
+    <p>We build trusted, long-term relationships with both clients and candidates — not just transactions.</p>
+  </section>
+
+  <section>
+    <h3>Our Commitment</h3>
+    <ul>
+      <li>Transparent, consultative engagement</li>
+      <li>Deep market insight and role benchmarking</li>
+      <li>Personal service from senior practitioners</li>
+      <li>Flexible solutions (permanent, contract, executive)</li>
+    </ul>
+    <p>We deliver recruitment that’s strategic, swift and sustainable — helping you build a data-driven future with the right people.</p>
+  </section>
+
+  <section class="contact-section">
+    <h3>Get in Touch</h3>
+    <p>We’d love to hear from you. Whether you’re looking for top data, AI, or tech talent, or just want to explore options, reach out.</p>
+    <a href="mailto:hello@data-people.co.uk" class="btn" style="margin-top:10px;">Talk to Data People</a>
+    <p style="margin-top:10px; color:#cbd5e1;">We reply within 24 hours.</p>
+  </section>
+
+  <footer>
+    <a href="mailto:hello@data-people.co.uk" style="display:block; margin-bottom:5px; text-decoration:underline;">Talk to Data People</a>
+    <p>© Data People · data-people.co.uk · Specialist Data, AI & Tech Recruitment</p>
+  </footer>
+
+</body>
+</html>data
